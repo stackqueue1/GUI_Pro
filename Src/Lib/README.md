@@ -1,0 +1,1 @@
+使用tool下的cmd工具生成的协议文件放在protocol文件夹中，proto是需要自己手动编制的协议

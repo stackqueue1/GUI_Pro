@@ -1,0 +1,18 @@
+C:\Users\hp\Documents\ChatGPT\MessageManager\resume_mmo\mmorpg\Src\Lib\Protocol\bin\Debug\Protocol.dll
+C:\Users\hp\Documents\ChatGPT\MessageManager\resume_mmo\mmorpg\Src\Lib\Protocol\bin\Debug\Protocol.pdb
+C:\Users\hp\Documents\ChatGPT\MessageManager\resume_mmo\mmorpg\Src\Lib\Protocol\bin\Debug\protobuf-net.dll
+C:\Users\hp\Documents\ChatGPT\MessageManager\resume_mmo\mmorpg\Src\Lib\Protocol\bin\Debug\protobuf-net.xml
+C:\Users\hp\Documents\ChatGPT\MessageManager\resume_mmo\mmorpg\Src\Lib\Protocol\obj\Debug\Protocol.csproj.AssemblyReference.cache
+C:\Users\hp\Documents\ChatGPT\MessageManager\resume_mmo\mmorpg\Src\Lib\Protocol\obj\Debug\Protocol.csproj.CoreCompileInputs.cache
+C:\Users\hp\Documents\ChatGPT\MessageManager\resume_mmo\mmorpg\Src\Lib\Protocol\obj\Debug\Protocol.csproj.Up2Date
+C:\Users\hp\Documents\ChatGPT\MessageManager\resume_mmo\mmorpg\Src\Lib\Protocol\obj\Debug\Protocol.dll
+C:\Users\hp\Documents\ChatGPT\MessageManager\resume_mmo\mmorpg\Src\Lib\Protocol\obj\Debug\Protocol.pdb
+C:\Users\hp\GUI Pro\Src\Lib\Protocol\bin\Debug\Protocol.dll
+C:\Users\hp\GUI Pro\Src\Lib\Protocol\bin\Debug\Protocol.pdb
+C:\Users\hp\GUI Pro\Src\Lib\Protocol\bin\Debug\protobuf-net.dll
+C:\Users\hp\GUI Pro\Src\Lib\Protocol\bin\Debug\protobuf-net.xml
+C:\Users\hp\GUI Pro\Src\Lib\Protocol\obj\Debug\Protocol.csproj.AssemblyReference.cache
+C:\Users\hp\GUI Pro\Src\Lib\Protocol\obj\Debug\Protocol.csproj.CoreCompileInputs.cache
+C:\Users\hp\GUI Pro\Src\Lib\Protocol\obj\Debug\Protocol.csproj.Up2Date
+C:\Users\hp\GUI Pro\Src\Lib\Protocol\obj\Debug\Protocol.dll
+C:\Users\hp\GUI Pro\Src\Lib\Protocol\obj\Debug\Protocol.pdb

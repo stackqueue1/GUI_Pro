@@ -1,0 +1,28 @@
+C:\Users\hp\Documents\ChatGPT\MessageManager\resume_mmo\mmorpg\Src\Lib\Common\obj\Debug\Common.csproj.AssemblyReference.cache
+C:\Users\hp\Documents\ChatGPT\MessageManager\resume_mmo\mmorpg\Src\Lib\Common\obj\Debug\Common.csproj.CoreCompileInputs.cache
+C:\Users\hp\Documents\ChatGPT\MessageManager\resume_mmo\mmorpg\Src\Lib\Common\bin\Debug\Common.dll
+C:\Users\hp\Documents\ChatGPT\MessageManager\resume_mmo\mmorpg\Src\Lib\Common\bin\Debug\Common.pdb
+C:\Users\hp\Documents\ChatGPT\MessageManager\resume_mmo\mmorpg\Src\Lib\Common\bin\Debug\log4net.dll
+C:\Users\hp\Documents\ChatGPT\MessageManager\resume_mmo\mmorpg\Src\Lib\Common\bin\Debug\protobuf-net.dll
+C:\Users\hp\Documents\ChatGPT\MessageManager\resume_mmo\mmorpg\Src\Lib\Common\bin\Debug\Protocol.dll
+C:\Users\hp\Documents\ChatGPT\MessageManager\resume_mmo\mmorpg\Src\Lib\Common\bin\Debug\UnityEngine.dll
+C:\Users\hp\Documents\ChatGPT\MessageManager\resume_mmo\mmorpg\Src\Lib\Common\bin\Debug\Protocol.pdb
+C:\Users\hp\Documents\ChatGPT\MessageManager\resume_mmo\mmorpg\Src\Lib\Common\bin\Debug\log4net.xml
+C:\Users\hp\Documents\ChatGPT\MessageManager\resume_mmo\mmorpg\Src\Lib\Common\bin\Debug\protobuf-net.xml
+C:\Users\hp\Documents\ChatGPT\MessageManager\resume_mmo\mmorpg\Src\Lib\Common\obj\Debug\Common.csproj.Up2Date
+C:\Users\hp\Documents\ChatGPT\MessageManager\resume_mmo\mmorpg\Src\Lib\Common\obj\Debug\Common.dll
+C:\Users\hp\Documents\ChatGPT\MessageManager\resume_mmo\mmorpg\Src\Lib\Common\obj\Debug\Common.pdb
+C:\Users\hp\GUI Pro\Src\Lib\Common\bin\Debug\Common.dll
+C:\Users\hp\GUI Pro\Src\Lib\Common\bin\Debug\Common.pdb
+C:\Users\hp\GUI Pro\Src\Lib\Common\bin\Debug\log4net.dll
+C:\Users\hp\GUI Pro\Src\Lib\Common\bin\Debug\protobuf-net.dll
+C:\Users\hp\GUI Pro\Src\Lib\Common\bin\Debug\Protocol.dll
+C:\Users\hp\GUI Pro\Src\Lib\Common\bin\Debug\UnityEngine.dll
+C:\Users\hp\GUI Pro\Src\Lib\Common\bin\Debug\Protocol.pdb
+C:\Users\hp\GUI Pro\Src\Lib\Common\bin\Debug\log4net.xml
+C:\Users\hp\GUI Pro\Src\Lib\Common\bin\Debug\protobuf-net.xml
+C:\Users\hp\GUI Pro\Src\Lib\Common\obj\Debug\Common.csproj.AssemblyReference.cache
+C:\Users\hp\GUI Pro\Src\Lib\Common\obj\Debug\Common.csproj.CoreCompileInputs.cache
+C:\Users\hp\GUI Pro\Src\Lib\Common\obj\Debug\Common.csproj.Up2Date
+C:\Users\hp\GUI Pro\Src\Lib\Common\obj\Debug\Common.dll
+C:\Users\hp\GUI Pro\Src\Lib\Common\obj\Debug\Common.pdb
