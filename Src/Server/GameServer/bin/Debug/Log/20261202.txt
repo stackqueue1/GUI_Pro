@@ -1,0 +1,133 @@
+
+2026-12-02 16:16:20,059 [1] [INFO ] [GameServer] £ºGame Server Init
+2026-12-02 16:16:21,043 [1] [WARN ] [GameServer] £ºStarting Listener...
+2026-12-02 16:16:21,085 [6] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-12-02 16:16:21,085 [7] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-12-02 16:16:21,112 [5] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-12-02 16:16:21,112 [8] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-12-02 16:16:21,112 [9] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-12-02 16:16:21,112 [10] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-12-02 16:16:21,112 [12] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-12-02 16:16:21,112 [11] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-12-02 16:16:21,154 [1] [WARN ] [GameServer] £ºNetService Started
+2026-12-02 16:17:12,583 [3] [WARN ] [GameServer] £ºClient[127.0.0.1:63162]] Connected
+2026-12-02 16:17:12,647 [3] [WARN ] [GameServer] £ºClient[] DataReceived Len:39
+2026-12-02 16:17:12,831 [5] [INFO ] [GameServer] £ºOnUserRegisterRequest: 123@qq.com?, ***?
+2026-12-02 16:17:15,765 [17] [WARN ] [GameServer] £ºClient[] DataReceived Len:39
+2026-12-02 16:17:15,765 [6] [INFO ] [GameServer] £ºOnUserRegisterRequest: 123@qq.com?, ***?
+2026-12-02 16:18:23,708 [1] [INFO ] [GameServer] £ºGame Server Init
+2026-12-02 16:18:23,851 [1] [WARN ] [GameServer] £ºStarting Listener...
+2026-12-02 16:18:23,916 [6] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-12-02 16:18:23,916 [10] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-12-02 16:18:23,916 [12] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-12-02 16:18:23,916 [9] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-12-02 16:18:23,916 [13] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-12-02 16:18:23,916 [14] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-12-02 16:18:23,916 [15] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-12-02 16:18:23,916 [11] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-12-02 16:18:23,959 [1] [WARN ] [GameServer] £ºNetService Started
+2026-12-02 16:18:25,089 [4] [WARN ] [GameServer] £ºClient[127.0.0.1:64927]] Connected
+2026-12-02 16:18:34,667 [3] [WARN ] [GameServer] £ºClient[] DataReceived Len:39
+2026-12-02 16:18:34,777 [6] [INFO ] [GameServer] £ºOnUserRegisterRequest: 123@qq.com?, ***?
+2026-12-02 16:18:57,911 [3] [WARN ] [GameServer] £ºClient[] DataReceived Len:31
+2026-12-02 16:18:57,914 [6] [INFO ] [GameServer] £ºOnUserLoginRequest: 123@qq.com?, ***?
+2026-12-02 16:19:04,266 [23] [WARN ] [GameServer] £ºClient[] DataReceived Len:31
+2026-12-02 16:19:04,266 [6] [INFO ] [GameServer] £ºOnUserLoginRequest: 123@qq.com?, ***?
+2026-12-02 16:19:22,597 [23] [WARN ] [GameServer] £ºClient[] DataReceived Len:31
+2026-12-02 16:19:22,598 [6] [INFO ] [GameServer] £ºOnUserLoginRequest: 123@qq.com?, ***?
+2026-12-02 16:20:28,847 [23] [WARN ] [GameServer] £ºClient[] Disconnected
+2026-12-02 16:20:58,345 [8] [WARN ] [GameServer] £ºClient[127.0.0.1:52074]] Connected
+2026-12-02 16:20:58,394 [8] [WARN ] [GameServer] £ºClient[] DataReceived Len:31
+2026-12-02 16:20:58,395 [6] [INFO ] [GameServer] £ºOnUserLoginRequest: 123@qq.com?, ***?
+2026-12-02 16:21:19,109 [22] [WARN ] [GameServer] £ºClient[] Disconnected
+2026-12-02 16:23:10,233 [20] [WARN ] [GameServer] £ºClient[127.0.0.1:52182]] Connected
+2026-12-02 16:23:10,294 [20] [WARN ] [GameServer] £ºClient[] DataReceived Len:31
+2026-12-02 16:23:10,294 [6] [INFO ] [GameServer] £ºOnUserLoginRequest: 123@qq.com?, ***?
+2026-12-02 16:24:41,589 [22] [WARN ] [GameServer] £ºClient[] Disconnected
+2026-12-02 16:29:31,172 [3] [WARN ] [GameServer] £ºClient[127.0.0.1:60194]] Connected
+2026-12-02 16:29:31,237 [3] [WARN ] [GameServer] £ºClient[] DataReceived Len:31
+2026-12-02 16:29:31,238 [6] [INFO ] [GameServer] £ºOnUserLoginRequest: 123@qq.com?, ***?
+2026-12-02 16:35:02,196 [7] [WARN ] [GameServer] £ºClient[] Disconnected
+2026-12-02 16:36:38,091 [7] [WARN ] [GameServer] £ºClient[127.0.0.1:53660]] Connected
+2026-12-02 16:36:38,143 [7] [WARN ] [GameServer] £ºClient[] DataReceived Len:31
+2026-12-02 16:36:38,146 [6] [INFO ] [GameServer] £ºOnUserLoginRequest: 123@qq.com?, ***?
+2026-12-02 16:36:43,251 [32] [WARN ] [GameServer] £ºClient[] Disconnected
+2026-12-02 16:37:44,418 [32] [WARN ] [GameServer] £ºClient[127.0.0.1:52262]] Connected
+2026-12-02 16:37:44,477 [32] [WARN ] [GameServer] £ºClient[] DataReceived Len:31
+2026-12-02 16:37:44,477 [6] [INFO ] [GameServer] £ºOnUserLoginRequest: 123@qq.com?, ***?
+2026-12-02 16:37:55,605 [35] [WARN ] [GameServer] £ºClient[] Disconnected
+2026-12-02 16:38:16,790 [35] [WARN ] [GameServer] £ºClient[127.0.0.1:55553]] Connected
+2026-12-02 16:38:16,849 [35] [WARN ] [GameServer] £ºClient[] DataReceived Len:31
+2026-12-02 16:38:16,849 [6] [INFO ] [GameServer] £ºOnUserLoginRequest: 123@qq.com?, ***?
+2026-12-02 16:38:24,383 [38] [WARN ] [GameServer] £ºClient[] Disconnected
+2026-12-02 16:39:11,900 [38] [WARN ] [GameServer] £ºClient[127.0.0.1:57655]] Connected
+2026-12-02 16:39:11,960 [40] [WARN ] [GameServer] £ºClient[] DataReceived Len:31
+2026-12-02 16:39:11,960 [6] [INFO ] [GameServer] £ºOnUserLoginRequest: 123@qq.com?, ***?
+2026-12-02 16:39:15,218 [39] [WARN ] [GameServer] £ºClient[] DataReceived Len:31
+2026-12-02 16:39:15,218 [6] [INFO ] [GameServer] £ºOnUserLoginRequest: 123@qq.com?, ***?
+2026-12-02 16:39:25,216 [40] [WARN ] [GameServer] £ºClient[] Disconnected
+2026-12-02 22:22:03,799 [1] [INFO ] [GameServer] £ºGame Server Init
+2026-12-02 22:22:04,678 [1] [WARN ] [GameServer] £ºStarting Listener...
+2026-12-02 22:22:04,695 [7] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-12-02 22:22:04,695 [11] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-12-02 22:22:04,696 [9] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-12-02 22:22:04,696 [10] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-12-02 22:22:04,696 [5] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-12-02 22:22:04,737 [16] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-12-02 22:22:04,738 [8] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-12-02 22:22:04,737 [6] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-12-02 22:22:04,793 [1] [WARN ] [GameServer] £ºNetService Started
+2026-12-02 22:26:32,838 [3] [WARN ] [GameServer] £ºClient[127.0.0.1:55166]] Connected
+2026-12-02 22:26:32,885 [3] [WARN ] [GameServer] £ºClient[] DataReceived Len:31
+2026-12-02 22:26:33,064 [5] [INFO ] [GameServer] £ºOnUserLoginRequest: 123@qq.com?, ***?
+2026-12-02 22:27:04,838 [13] [WARN ] [GameServer] £ºClient[] Disconnected
+2026-12-02 22:44:35,551 [13] [WARN ] [GameServer] £ºClient[127.0.0.1:56904]] Connected
+2026-12-02 22:44:35,595 [13] [WARN ] [GameServer] £ºClient[] DataReceived Len:39
+2026-12-02 22:44:35,625 [5] [INFO ] [GameServer] £ºOnUserRegisterRequest: 123@qq.com?, ***?
+2026-12-02 22:44:51,805 [32] [WARN ] [GameServer] £ºClient[] DataReceived Len:41
+2026-12-02 22:44:51,806 [5] [INFO ] [GameServer] £ºOnUserRegisterRequest: 12345@qq.com?, ***?
+2026-12-02 22:45:08,900 [32] [WARN ] [GameServer] £ºClient[] DataReceived Len:33
+2026-12-02 22:45:08,900 [5] [INFO ] [GameServer] £ºOnUserLoginRequest: 12345@qq.com?, ***?
+2026-12-02 22:45:21,120 [33] [WARN ] [GameServer] £ºClient[] Disconnected
+2026-12-02 22:50:59,039 [33] [WARN ] [GameServer] £ºClient[127.0.0.1:51865]] Connected
+2026-12-02 22:50:59,105 [33] [WARN ] [GameServer] £ºClient[] DataReceived Len:31
+2026-12-02 22:50:59,106 [5] [INFO ] [GameServer] £ºOnUserLoginRequest: 123@qq.com?, ***?
+2026-12-02 22:51:02,589 [19] [WARN ] [GameServer] £ºClient[] Disconnected
+2026-12-02 22:52:12,092 [19] [WARN ] [GameServer] £ºClient[127.0.0.1:59132]] Connected
+2026-12-02 22:52:12,157 [19] [WARN ] [GameServer] £ºClient[] DataReceived Len:31
+2026-12-02 22:52:12,169 [5] [INFO ] [GameServer] £ºOnUserLoginRequest: 123@qq.com?, ***?
+2026-12-02 22:52:41,684 [26] [WARN ] [GameServer] £ºClient[] Disconnected
+2026-12-02 23:02:44,378 [26] [WARN ] [GameServer] £ºClient[127.0.0.1:51009]] Connected
+2026-12-02 23:02:44,429 [26] [WARN ] [GameServer] £ºClient[] DataReceived Len:31
+2026-12-02 23:02:44,433 [5] [INFO ] [GameServer] £ºOnUserLoginRequest: 123@qq.com?, ***?
+2026-12-02 23:02:46,541 [22] [WARN ] [GameServer] £ºClient[] Disconnected
+2026-12-02 23:03:02,934 [22] [WARN ] [GameServer] £ºClient[127.0.0.1:60415]] Connected
+2026-12-02 23:03:02,997 [22] [WARN ] [GameServer] £ºClient[] DataReceived Len:25
+2026-12-02 23:03:02,997 [5] [INFO ] [GameServer] £ºOnUserLoginRequest: 123@qq.com, 123
+2026-12-02 23:03:11,365 [23] [WARN ] [GameServer] £ºClient[] DataReceived Len:26
+2026-12-02 23:03:11,366 [5] [INFO ] [GameServer] £ºOnUserLoginRequest: 123@qq.com, 1234
+2026-12-02 23:03:20,543 [23] [WARN ] [GameServer] £ºClient[] DataReceived Len:26
+2026-12-02 23:03:20,544 [5] [INFO ] [GameServer] £ºOnUserLoginRequest: 123@qq.com, 1234
+2026-12-02 23:03:56,588 [21] [WARN ] [GameServer] £ºClient[] DataReceived Len:25
+2026-12-02 23:03:56,589 [5] [INFO ] [GameServer] £ºOnUserLoginRequest: 123@qq.com, 123
+2026-12-02 23:05:01,300 [21] [WARN ] [GameServer] £ºClient[] Disconnected
+2026-12-02 23:06:09,115 [37] [WARN ] [GameServer] £ºClient[127.0.0.1:61059]] Connected
+2026-12-02 23:06:09,184 [37] [WARN ] [GameServer] £ºClient[] DataReceived Len:25
+2026-12-02 23:06:09,185 [5] [INFO ] [GameServer] £ºOnUserLoginRequest: 123@qq.com, 123
+2026-12-02 23:06:41,288 [32] [WARN ] [GameServer] £ºClient[] DataReceived Len:25
+2026-12-02 23:06:41,289 [5] [INFO ] [GameServer] £ºOnUserLoginRequest: 123@qq.com, 123
+2026-12-02 23:08:52,863 [21] [WARN ] [GameServer] £ºClient[] DataReceived Len:30
+2026-12-02 23:08:52,866 [5] [INFO ] [GameServer] £ºOnUserRegisterRequest: 123@qq.com, 123
+2026-12-02 23:09:12,156 [20] [WARN ] [GameServer] £ºClient[] DataReceived Len:25
+2026-12-02 23:09:12,156 [5] [INFO ] [GameServer] £ºOnUserLoginRequest: 123@qq.com, 123
+2026-12-02 23:09:19,387 [19] [WARN ] [GameServer] £ºClient[] Disconnected
+2026-12-02 23:12:51,500 [19] [WARN ] [GameServer] £ºClient[127.0.0.1:61784]] Connected
+2026-12-02 23:12:51,552 [19] [WARN ] [GameServer] £ºClient[] DataReceived Len:30
+2026-12-02 23:12:51,553 [5] [INFO ] [GameServer] £ºOnUserRegisterRequest: 123@qq.com, 123
+2026-12-02 23:15:55,174 [27] [WARN ] [GameServer] £ºClient[] DataReceived Len:30
+2026-12-02 23:15:55,174 [5] [INFO ] [GameServer] £ºOnUserRegisterRequest: 123@qq.com, 123
+2026-12-02 23:16:08,243 [18] [WARN ] [GameServer] £ºClient[] DataReceived Len:32
+2026-12-02 23:16:08,244 [5] [INFO ] [GameServer] £ºOnUserRegisterRequest: 123@qq.com, 1234
+2026-12-02 23:16:18,744 [18] [WARN ] [GameServer] £ºClient[] DataReceived Len:25
+2026-12-02 23:16:18,746 [5] [INFO ] [GameServer] £ºOnUserLoginRequest: 123@qq.com, 123
+2026-12-02 23:16:21,540 [36] [WARN ] [GameServer] £ºClient[] Disconnected

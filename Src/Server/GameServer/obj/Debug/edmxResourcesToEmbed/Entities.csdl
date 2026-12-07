@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="GUIProModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+  <EntityType Name="TUser">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Int64" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Email" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Password" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="RegisterDate" Type="DateTime" Precision="3" />
+    <NavigationProperty Name="Player" Relationship="GUIProModel.UserPlayer" FromRole="User" ToRole="Player" />
+    <Property Name="Name" Type="String" Nullable="false" />
+  </EntityType>
+  <EntityContainer Name="GUIProEntities" annotation:LazyLoadingEnabled="true">
+    <EntitySet Name="Users" EntityType="GUIProModel.TUser" />
+    <EntitySet Name="Players" EntityType="GUIProModel.TPlayer" />
+    <AssociationSet Name="UserPlayer" Association="GUIProModel.UserPlayer">
+      <End Role="User" EntitySet="Users" />
+      <End Role="Player" EntitySet="Players" />
+    </AssociationSet>
+  </EntityContainer>
+  <EntityType Name="TPlayer">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+  </EntityType>
+  <Association Name="UserPlayer">
+    <End Type="GUIProModel.TUser" Role="User" Multiplicity="0..1" />
+    <End Type="GUIProModel.TPlayer" Role="Player" Multiplicity="1" />
+  </Association>
+</Schema>

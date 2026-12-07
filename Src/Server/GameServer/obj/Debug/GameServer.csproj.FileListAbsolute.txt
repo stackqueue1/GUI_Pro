@@ -1,0 +1,78 @@
+C:\Users\hp\Documents\ChatGPT\MessageManager\resume_mmo\mmorpg\Src\Server\GameServer\GameServer\obj\Debug\GameServer.csproj.AssemblyReference.cache
+C:\Users\hp\Documents\ChatGPT\MessageManager\resume_mmo\mmorpg\Src\Server\GameServer\GameServer\obj\Debug\GameServer.csproj.CoreCompileInputs.cache
+C:\Users\hp\Documents\ChatGPT\MessageManager\resume_mmo\mmorpg\Src\Server\GameServer\GameServer\bin\Debug\log4net.xml
+C:\Users\hp\Documents\ChatGPT\MessageManager\resume_mmo\mmorpg\Src\Server\GameServer\GameServer\bin\Debug\GameServer.exe.config
+C:\Users\hp\Documents\ChatGPT\MessageManager\resume_mmo\mmorpg\Src\Server\GameServer\GameServer\bin\Debug\GameServer.exe
+C:\Users\hp\Documents\ChatGPT\MessageManager\resume_mmo\mmorpg\Src\Server\GameServer\GameServer\bin\Debug\GameServer.pdb
+C:\Users\hp\Documents\ChatGPT\MessageManager\resume_mmo\mmorpg\Src\Server\GameServer\GameServer\bin\Debug\Common.dll
+C:\Users\hp\Documents\ChatGPT\MessageManager\resume_mmo\mmorpg\Src\Server\GameServer\GameServer\bin\Debug\EntityFramework.dll
+C:\Users\hp\Documents\ChatGPT\MessageManager\resume_mmo\mmorpg\Src\Server\GameServer\GameServer\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\hp\Documents\ChatGPT\MessageManager\resume_mmo\mmorpg\Src\Server\GameServer\GameServer\bin\Debug\log4net.dll
+C:\Users\hp\Documents\ChatGPT\MessageManager\resume_mmo\mmorpg\Src\Server\GameServer\GameServer\bin\Debug\Newtonsoft.Json.dll
+C:\Users\hp\Documents\ChatGPT\MessageManager\resume_mmo\mmorpg\Src\Server\GameServer\GameServer\bin\Debug\protobuf-net.dll
+C:\Users\hp\Documents\ChatGPT\MessageManager\resume_mmo\mmorpg\Src\Server\GameServer\GameServer\bin\Debug\Protocol.dll
+C:\Users\hp\Documents\ChatGPT\MessageManager\resume_mmo\mmorpg\Src\Server\GameServer\GameServer\bin\Debug\UnityEngine.dll
+C:\Users\hp\Documents\ChatGPT\MessageManager\resume_mmo\mmorpg\Src\Server\GameServer\GameServer\bin\Debug\Common.pdb
+C:\Users\hp\Documents\ChatGPT\MessageManager\resume_mmo\mmorpg\Src\Server\GameServer\GameServer\bin\Debug\Protocol.pdb
+C:\Users\hp\Documents\ChatGPT\MessageManager\resume_mmo\mmorpg\Src\Server\GameServer\GameServer\bin\Debug\EntityFramework.xml
+C:\Users\hp\Documents\ChatGPT\MessageManager\resume_mmo\mmorpg\Src\Server\GameServer\GameServer\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\hp\Documents\ChatGPT\MessageManager\resume_mmo\mmorpg\Src\Server\GameServer\GameServer\bin\Debug\Newtonsoft.Json.xml
+C:\Users\hp\Documents\ChatGPT\MessageManager\resume_mmo\mmorpg\Src\Server\GameServer\GameServer\bin\Debug\protobuf-net.xml
+C:\Users\hp\Documents\ChatGPT\MessageManager\resume_mmo\mmorpg\Src\Server\GameServer\GameServer\bin\Debug\zh-Hans\EntityFramework.resources.dll
+C:\Users\hp\Documents\ChatGPT\MessageManager\resume_mmo\mmorpg\Src\Server\GameServer\GameServer\bin\Debug\zh-Hans\EntityFramework.SqlServer.resources.dll
+C:\Users\hp\Documents\ChatGPT\MessageManager\resume_mmo\mmorpg\Src\Server\GameServer\GameServer\obj\Debug\GameServer.csproj.Up2Date
+C:\Users\hp\Documents\ChatGPT\MessageManager\resume_mmo\mmorpg\Src\Server\GameServer\GameServer\obj\Debug\GameServer.exe
+C:\Users\hp\Documents\ChatGPT\MessageManager\resume_mmo\mmorpg\Src\Server\GameServer\GameServer\obj\Debug\GameServer.pdb
+C:\Users\hp\Documents\ChatGPT\MessageManager\resume_mmo\mmorpg\Src\Server\GameServer\GameServer\obj\Debug\GameServer.exe.config
+C:\Users\hp\GUI Pro\Src\Server\GameServer\bin\Debug\GameServer.exe
+C:\Users\hp\GUI Pro\Src\Server\GameServer\bin\Debug\Common.dll
+C:\Users\hp\GUI Pro\Src\Server\GameServer\bin\Debug\EntityFramework.dll
+C:\Users\hp\GUI Pro\Src\Server\GameServer\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\hp\GUI Pro\Src\Server\GameServer\bin\Debug\log4net.dll
+C:\Users\hp\GUI Pro\Src\Server\GameServer\bin\Debug\protobuf-net.dll
+C:\Users\hp\GUI Pro\Src\Server\GameServer\bin\Debug\Protocol.dll
+C:\Users\hp\GUI Pro\Src\Server\GameServer\bin\Debug\log4net.xml
+C:\Users\hp\GUI Pro\Src\Server\GameServer\bin\Debug\GameServer.exe.config
+C:\Users\hp\GUI Pro\Src\Server\GameServer\bin\Debug\GameServer.pdb
+C:\Users\hp\GUI Pro\Src\Server\GameServer\bin\Debug\Newtonsoft.Json.dll
+C:\Users\hp\GUI Pro\Src\Server\GameServer\bin\Debug\UnityEngine.dll
+C:\Users\hp\GUI Pro\Src\Server\GameServer\bin\Debug\Common.pdb
+C:\Users\hp\GUI Pro\Src\Server\GameServer\bin\Debug\Protocol.pdb
+C:\Users\hp\GUI Pro\Src\Server\GameServer\bin\Debug\EntityFramework.xml
+C:\Users\hp\GUI Pro\Src\Server\GameServer\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\hp\GUI Pro\Src\Server\GameServer\bin\Debug\Newtonsoft.Json.xml
+C:\Users\hp\GUI Pro\Src\Server\GameServer\bin\Debug\protobuf-net.xml
+C:\Users\hp\GUI Pro\Src\Server\GameServer\bin\Debug\zh-Hans\EntityFramework.resources.dll
+C:\Users\hp\GUI Pro\Src\Server\GameServer\bin\Debug\zh-Hans\EntityFramework.SqlServer.resources.dll
+C:\Users\hp\GUI Pro\Src\Server\GameServer\obj\Debug\GameServer.csproj.AssemblyReference.cache
+C:\Users\hp\GUI Pro\Src\Server\GameServer\obj\Debug\GameServer.csproj.CoreCompileInputs.cache
+C:\Users\hp\GUI Pro\Src\Server\GameServer\obj\Debug\GameServer.csproj.Up2Date
+C:\Users\hp\GUI Pro\Src\Server\GameServer\obj\Debug\GameServer.exe
+C:\Users\hp\GUI Pro\Src\Server\GameServer\obj\Debug\GameServer.pdb
+C:\Users\hp\GUI Pro\Src\Server\GameServer\obj\Debug\GameServer.exe.config
+D:\UnityProjects\GUI Pro\Src\Server\GameServer\bin\Debug\log4net.xml
+D:\UnityProjects\GUI Pro\Src\Server\GameServer\bin\Debug\GameServer.exe.config
+D:\UnityProjects\GUI Pro\Src\Server\GameServer\bin\Debug\GameServer.exe
+D:\UnityProjects\GUI Pro\Src\Server\GameServer\bin\Debug\GameServer.pdb
+D:\UnityProjects\GUI Pro\Src\Server\GameServer\bin\Debug\Common.dll
+D:\UnityProjects\GUI Pro\Src\Server\GameServer\bin\Debug\EntityFramework.dll
+D:\UnityProjects\GUI Pro\Src\Server\GameServer\bin\Debug\EntityFramework.SqlServer.dll
+D:\UnityProjects\GUI Pro\Src\Server\GameServer\bin\Debug\log4net.dll
+D:\UnityProjects\GUI Pro\Src\Server\GameServer\bin\Debug\Newtonsoft.Json.dll
+D:\UnityProjects\GUI Pro\Src\Server\GameServer\bin\Debug\protobuf-net.dll
+D:\UnityProjects\GUI Pro\Src\Server\GameServer\bin\Debug\Protocol.dll
+D:\UnityProjects\GUI Pro\Src\Server\GameServer\bin\Debug\UnityEngine.dll
+D:\UnityProjects\GUI Pro\Src\Server\GameServer\bin\Debug\Common.pdb
+D:\UnityProjects\GUI Pro\Src\Server\GameServer\bin\Debug\Protocol.pdb
+D:\UnityProjects\GUI Pro\Src\Server\GameServer\bin\Debug\EntityFramework.xml
+D:\UnityProjects\GUI Pro\Src\Server\GameServer\bin\Debug\EntityFramework.SqlServer.xml
+D:\UnityProjects\GUI Pro\Src\Server\GameServer\bin\Debug\Newtonsoft.Json.xml
+D:\UnityProjects\GUI Pro\Src\Server\GameServer\bin\Debug\protobuf-net.xml
+D:\UnityProjects\GUI Pro\Src\Server\GameServer\bin\Debug\zh-Hans\EntityFramework.resources.dll
+D:\UnityProjects\GUI Pro\Src\Server\GameServer\bin\Debug\zh-Hans\EntityFramework.SqlServer.resources.dll
+D:\UnityProjects\GUI Pro\Src\Server\GameServer\obj\Debug\GameServer.csproj.AssemblyReference.cache
+D:\UnityProjects\GUI Pro\Src\Server\GameServer\obj\Debug\GameServer.exe.config
+D:\UnityProjects\GUI Pro\Src\Server\GameServer\obj\Debug\GameServer.csproj.CoreCompileInputs.cache
+D:\UnityProjects\GUI Pro\Src\Server\GameServer\obj\Debug\GameServer.csproj.Up2Date
+D:\UnityProjects\GUI Pro\Src\Server\GameServer\obj\Debug\GameServer.exe
+D:\UnityProjects\GUI Pro\Src\Server\GameServer\obj\Debug\GameServer.pdb

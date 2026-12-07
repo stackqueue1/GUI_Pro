@@ -1,0 +1,90 @@
+
+2026-11-28 09:58:58,662 [1] [INFO ] [GameServer] £ºGame Server Init
+2026-11-28 09:58:58,912 [1] [WARN ] [GameServer] £ºStarting Listener...
+2026-11-28 09:58:58,973 [5] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-11-28 09:58:58,974 [8] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-11-28 09:58:58,974 [15] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-11-28 09:58:58,974 [10] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-11-28 09:58:58,977 [6] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-11-28 09:58:58,977 [9] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-11-28 09:58:58,978 [11] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-11-28 09:58:58,981 [12] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-11-28 09:58:59,019 [1] [WARN ] [GameServer] £ºNetService Started
+2026-11-28 20:06:23,921 [1] [INFO ] [GameServer] £ºGame Server Init
+2026-11-28 20:06:24,353 [1] [WARN ] [GameServer] £ºStarting Listener...
+2026-11-28 20:06:24,421 [5] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-11-28 20:06:24,421 [10] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-11-28 20:06:24,422 [8] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-11-28 20:06:24,422 [14] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-11-28 20:06:24,422 [13] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-11-28 20:06:24,422 [11] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-11-28 20:06:24,423 [15] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-11-28 20:06:24,425 [12] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-11-28 20:06:24,464 [1] [WARN ] [GameServer] £ºNetService Started
+2026-11-28 20:15:17,673 [3] [WARN ] [GameServer] £ºClient[127.0.0.1:57589]] Connected
+2026-11-28 20:15:17,700 [3] [WARN ] [GameServer] £ºClient[] DataReceived Len:28
+2026-11-28 20:15:17,815 [5] [INFO ] [GameServer] £ºOnUserLoginRequest: King?, ******?
+2026-11-28 20:16:26,568 [3] [WARN ] [GameServer] £ºClient[] Disconnected
+2026-11-28 20:17:52,239 [17] [WARN ] [GameServer] £ºClient[127.0.0.1:51438]] Connected
+2026-11-28 20:17:52,295 [16] [WARN ] [GameServer] £ºClient[] DataReceived Len:25
+2026-11-28 20:17:52,296 [5] [INFO ] [GameServer] £ºOnUserLoginRequest: King?, ***?
+2026-11-28 20:19:16,720 [1] [INFO ] [GameServer] £ºGame Server Init
+2026-11-28 20:19:16,969 [1] [WARN ] [GameServer] £ºStarting Listener...
+2026-11-28 20:19:17,034 [6] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-11-28 20:19:17,036 [13] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-11-28 20:19:17,036 [7] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-11-28 20:19:17,036 [8] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-11-28 20:19:17,036 [15] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-11-28 20:19:17,037 [12] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-11-28 20:19:17,036 [11] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-11-28 20:19:17,036 [5] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-11-28 20:19:17,080 [1] [WARN ] [GameServer] £ºNetService Started
+2026-11-28 20:19:28,841 [3] [WARN ] [GameServer] £ºClient[127.0.0.1:54879]] Connected
+2026-11-28 20:19:28,895 [3] [WARN ] [GameServer] £ºClient[] DataReceived Len:25
+2026-11-28 20:19:29,005 [5] [INFO ] [GameServer] £ºOnUserLoginRequest: King?, ***?
+2026-11-28 20:19:49,708 [23] [WARN ] [GameServer] £ºClient[] DataReceived Len:25
+2026-11-28 20:19:49,709 [5] [INFO ] [GameServer] £ºOnUserLoginRequest: King?, ***?
+2026-11-28 20:20:01,327 [14] [WARN ] [GameServer] £ºClient[] DataReceived Len:25
+2026-11-28 20:20:01,327 [5] [INFO ] [GameServer] £ºOnUserLoginRequest: King?, ***?
+2026-11-28 20:20:42,445 [23] [WARN ] [GameServer] £ºClient[] DataReceived Len:25
+2026-11-28 20:20:42,446 [5] [INFO ] [GameServer] £ºOnUserLoginRequest: King?, ***?
+2026-11-28 20:21:37,016 [17] [WARN ] [GameServer] £ºClient[] Disconnected
+2026-11-28 20:25:49,080 [1] [INFO ] [GameServer] £ºGame Server Init
+2026-11-28 20:25:49,228 [1] [WARN ] [GameServer] £ºStarting Listener...
+2026-11-28 20:25:49,275 [11] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-11-28 20:25:49,275 [7] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-11-28 20:25:49,275 [6] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-11-28 20:25:49,275 [5] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-11-28 20:25:49,276 [8] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-11-28 20:25:49,311 [10] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-11-28 20:25:49,311 [12] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-11-28 20:25:49,311 [9] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-11-28 20:25:49,341 [1] [WARN ] [GameServer] £ºNetService Started
+2026-11-28 20:26:11,721 [3] [WARN ] [GameServer] £ºClient[127.0.0.1:60435]] Connected
+2026-11-28 20:26:11,775 [3] [WARN ] [GameServer] £ºClient[] DataReceived Len:25
+2026-11-28 20:26:11,878 [5] [INFO ] [GameServer] £ºOnUserLoginRequest: King?, ***?
+2026-11-28 20:26:28,509 [13] [WARN ] [GameServer] £ºClient[] DataReceived Len:25
+2026-11-28 20:26:28,509 [5] [INFO ] [GameServer] £ºOnUserLoginRequest: King?, ***?
+2026-11-28 20:28:15,130 [13] [WARN ] [GameServer] £ºClient[] Disconnected
+2026-11-28 20:32:25,087 [15] [WARN ] [GameServer] £ºClient[127.0.0.1:54633]] Connected
+2026-11-28 20:32:25,138 [15] [WARN ] [GameServer] £ºClient[] DataReceived Len:25
+2026-11-28 20:32:25,140 [5] [INFO ] [GameServer] £ºOnUserLoginRequest: King?, ***?
+2026-11-28 20:32:31,988 [3] [WARN ] [GameServer] £ºClient[] Disconnected
+2026-11-28 20:39:19,375 [3] [WARN ] [GameServer] £ºClient[127.0.0.1:57377]] Connected
+2026-11-28 20:39:19,431 [3] [WARN ] [GameServer] £ºClient[] DataReceived Len:34
+2026-11-28 20:39:19,435 [5] [INFO ] [GameServer] £ºOnUserLoginRequest: qwe@qq.com?, ******?
+2026-11-28 20:39:36,117 [16] [WARN ] [GameServer] £ºClient[] DataReceived Len:42
+2026-11-28 20:39:36,138 [5] [INFO ] [GameServer] £ºOnUserRegisterRequest: qwe@qq.com?, ***?
+2026-11-28 20:39:53,086 [17] [WARN ] [GameServer] £ºClient[] DataReceived Len:31
+2026-11-28 20:39:53,086 [5] [INFO ] [GameServer] £ºOnUserLoginRequest: qwe@qq.com?, ***?
+2026-11-28 20:39:56,814 [19] [WARN ] [GameServer] £ºClient[] DataReceived Len:31
+2026-11-28 20:39:56,815 [5] [INFO ] [GameServer] £ºOnUserLoginRequest: qwe@qq.com?, ***?
+2026-11-28 20:39:59,973 [17] [WARN ] [GameServer] £ºClient[] DataReceived Len:31
+2026-11-28 20:39:59,974 [6] [INFO ] [GameServer] £ºOnUserLoginRequest: qwe@qq.com?, ***?
+2026-11-28 20:40:03,269 [19] [WARN ] [GameServer] £ºClient[] DataReceived Len:31
+2026-11-28 20:40:03,270 [5] [INFO ] [GameServer] £ºOnUserLoginRequest: qwe@qq.com?, ***?
+2026-11-28 20:40:05,098 [19] [WARN ] [GameServer] £ºClient[] DataReceived Len:31
+2026-11-28 20:40:05,098 [6] [INFO ] [GameServer] £ºOnUserLoginRequest: qwe@qq.com?, ***?
+2026-11-28 20:40:06,414 [17] [WARN ] [GameServer] £ºClient[] DataReceived Len:31
+2026-11-28 20:40:06,414 [5] [INFO ] [GameServer] £ºOnUserLoginRequest: qwe@qq.com?, ***?
+2026-11-28 20:40:17,790 [19] [WARN ] [GameServer] £ºClient[] Disconnected

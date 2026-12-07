@@ -1,0 +1,16 @@
+
+2026-12-03 17:22:52,141 [1] [INFO ] [GameServer] £ºGame Server Init
+2026-12-03 17:22:53,292 [1] [WARN ] [GameServer] £ºStarting Listener...
+2026-12-03 17:22:53,335 [8] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-12-03 17:22:53,335 [5] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-12-03 17:22:53,335 [11] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-12-03 17:22:53,336 [6] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-12-03 17:22:53,336 [7] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-12-03 17:22:53,337 [9] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-12-03 17:22:53,337 [12] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-12-03 17:22:53,337 [10] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-12-03 17:22:53,405 [1] [WARN ] [GameServer] £ºNetService Started
+2026-12-03 17:23:38,205 [3] [WARN ] [GameServer] £ºClient[127.0.0.1:56595]] Connected
+2026-12-03 17:23:38,247 [3] [WARN ] [GameServer] £ºClient[] DataReceived Len:25
+2026-12-03 17:23:38,427 [5] [INFO ] [GameServer] £ºOnUserLoginRequest: 123@qq.com, 123
+2026-12-03 17:24:02,418 [3] [WARN ] [GameServer] £ºClient[] Disconnected
